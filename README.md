@@ -8,6 +8,12 @@ Winfluencers is Winvestour's influencer program. You get a personal coupon code:
 
 <img src="assets/how-it-works.png" alt="How Winfluencers works: 1. Apply; 2. Connect your accounts; 3. Share your coupon; 4. Get paid" width="100%">
 
+## Inside Winfluencers
+
+The application screen: join as an individual influencer, as an agency managing several creators, or through an agency in your country.
+
+<a href="https://www.winvestour.com/winfluencers"><img src="assets/join.webp" alt="Winfluencers application screen with the three ways to join" width="100%"></a>
+
 ## What you get
 
 - **A personal coupon code** that gives your followers a discount.
