@@ -1,139 +1,82 @@
-<div align="center">
-  <img src="assets/icon.png" width="96" alt="">
-</div>
+<p align="center"><img src="assets/banner.png" alt="Winfluencers: earn from your own coupon code." width="100%"></p>
 
-# Winfluencers Desktop
+<p align="center"><a href="https://github.com/Winvestour/winfluencers/releases/latest"><b>Download for Windows or Linux</b></a> &nbsp;·&nbsp; <a href="https://play.google.com/store/apps/details?id=com.winvestour.influencer"><b>Google Play</b></a> &nbsp;·&nbsp; <a href="https://www.winvestour.com/winfluencers"><b>Open in the browser</b></a></p>
 
-The native desktop shell for [Winfluencers](https://www.winvestour.com/winfluencers) — Winvestour's influencer program app. Built with [Tauri v2](https://tauri.app): a small, native window (~2 MB) that opens the live Winfluencers web app.
+# Winfluencers
 
-**Download the latest release:** see the [Releases](https://github.com/Winvestour/winfluencers/releases) page for Windows and Linux builds.
+Winfluencers is Winvestour's influencer program. You get a personal coupon code: your followers get a discount on Winvestour products, and you earn a share of every sale made with it, including the customer's renewals.
 
-<div align="center">
+<img src="assets/how-it-works.png" alt="How Winfluencers works: 1. Apply; 2. Connect your accounts; 3. Share your coupon; 4. Get paid" width="100%">
 
-<a href="https://github.com/Winvestour/winfluencers/releases/latest"><img src="https://img.shields.io/github/v/release/Winvestour/winfluencers?style=for-the-badge&color=E11D48&label=latest" alt="Latest release"></a>
-<a href="https://github.com/Winvestour/winfluencers/releases"><img src="https://img.shields.io/github/downloads/Winvestour/winfluencers/total?style=for-the-badge&color=E11D48" alt="Downloads"></a>
-<img src="https://img.shields.io/badge/platforms-Windows_%C2%B7_Linux-E11D48?style=for-the-badge" alt="Windows · Linux">
-<a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-E11D48?style=for-the-badge" alt="MIT license"></a>
+## What you get
 
-<a href="https://github.com/Winvestour/winfluencers/releases/latest"><img src="https://img.shields.io/badge/Download_for_Windows-.exe_%C2%B7_.msi-E11D48?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows" height="36"></a>&nbsp;
-<a href="https://github.com/Winvestour/winfluencers/releases/latest"><img src="https://img.shields.io/badge/Download_for_Linux-.deb_%C2%B7_.rpm_%C2%B7_.AppImage-E11D48?style=for-the-badge&logo=linux&logoColor=white" alt="Download for Linux" height="36"></a>&nbsp;
-<a href="https://play.google.com/store/apps/details?id=com.winvestour.influencer"><img src="https://img.shields.io/badge/Google_Play-Android-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" height="36"></a>
+- **A personal coupon code** that gives your followers a discount.
+- **Commission on every sale** made with your code, and on each renewal after it.
+- **One code for everything:** Wommerce, Wocial, hosting and domains.
+- **A live earnings dashboard** where every payment can be traced to its order.
+- **For agencies:** manage many influencers, run bulk campaigns, see reports and split commissions.
 
-<a href="https://www.winvestour.com/winfluencers"><b>Website</b></a> · <a href="https://www.winvestour.com/register"><b>Create a free account</b></a> · <a href="https://github.com/Winvestour"><b>All Winvestour apps</b></a>
+## Joining
 
-<img src="assets/hero.webp" alt="" width="760">
+Joining is free: no application fee, no monthly charge and no minimum sales. A free Winvestour account is all you need. Your earnings build up in your dashboard, and you can withdraw as soon as your balance passes the payout threshold.
 
-<sub>Earn commission on sales made with your own coupon code and match with brands.</sub>
+## Download
 
-</div>
+| Platform | How to get it |
+|---|---|
+| Windows 10/11 | `.exe` or `.msi` from the [latest release](https://github.com/Winvestour/winfluencers/releases/latest) |
+| Linux | `.deb`, `.rpm` or `.AppImage` from the [latest release](https://github.com/Winvestour/winfluencers/releases/latest) |
+| Android | [Google Play](https://play.google.com/store/apps/details?id=com.winvestour.influencer), or the [direct APK](https://www.winvestour.com/downloads/Winfluencers.apk) for devices without Play Store |
+| Any browser | [winvestour.com/winfluencers](https://www.winvestour.com/winfluencers), same account and data |
 
+The Windows installer is not code-signed yet, so Windows may show an "unknown publisher" prompt. It is built in the open from this repository by GitHub Actions, so you can check exactly what you install.
 
-## What this is
+## Questions
 
-This shell contains **no application logic** — it's a thin native window around `https://www.winvestour.com`. All of Winfluencers' actual functionality (applying to campaigns, connecting social accounts, earnings tracking, payouts) lives on the web and is identical across platforms; this repo only ships the native wrapper (window chrome, tray behavior, auto-sizing) so Winfluencers installs and feels like a real desktop app.
+<details><summary><b>Do I need a big following?</b></summary><br>
+No. There is no minimum follower count. Your earnings depend on the sales made with your code.
+</details>
 
-- Branded title bar (frameless window, rose, drag-to-move)
-- Single-instance (opening a second time focuses the existing window)
-- Window size/position remembered between launches
-- No telemetry, no bundled secrets, no local data storage beyond what the browser session already does
+<details><summary><b>Is the commission one-off?</b></summary><br>
+No. As long as the customer you brought keeps their subscription, you earn on every renewal.
+</details>
 
-## Highlights
+<details><summary><b>Which products can I promote?</b></summary><br>
+All Winvestour products: Wommerce plans, Wocial, hosting and domains. One code works for all of them.
+</details>
 
-| | | |
-|---|---|---|
-| ⚡ **Instant payout** | 🎟️ **Personal coupon code** | 📈 **Real-time tracking** |
-| 🌍 **Global brands** | 🤖 **AI approves applications in seconds** | 🔗 **Every sale tracked and tied to you** |
+More answers on the [Winfluencers page](https://www.winvestour.com/winfluencers).
 
-## How it works
+## About this repository
 
-1. **Post your content, get matched with brands** — Connect your accounts and AI matches you with the right brands.
-2. **AI approves in seconds** — Your application is reviewed automatically, no waiting.
-3. **Earn with your personal coupon code** — Every sale is tracked automatically and tied to you.
-4. **Withdraw your earnings instantly** — Track your commission live and withdraw whenever you like.
+This is the native desktop app for Winfluencers: a small [Tauri v2](https://tauri.app) window, about 2 MB, that opens the live Winfluencers web app. Everything Winfluencers does (campaigns, account verification, earnings tracking and payouts) runs on the web and is the same on every platform. This repository only holds the native wrapper:
 
-## Screenshots
+- a branded, frameless rose title bar
+- a single instance: opening it again focuses the open window
+- window size and position remembered between launches
+- no application logic, no telemetry, no bundled secrets
 
-<div align="center">
-<img src="assets/phone-1.webp" alt="Winfluencers screenshot 1" width="190">&nbsp;
-<img src="assets/phone-2.webp" alt="Winfluencers screenshot 2" width="190">&nbsp;
-<img src="assets/phone-3.webp" alt="Winfluencers screenshot 3" width="190">&nbsp;
-<img src="assets/phone-4.webp" alt="Winfluencers screenshot 4" width="190">
-<br><br>
-<a href="https://www.winvestour.com/winfluencers/screenshots">See all screenshots →</a>
-</div>
-
-## Building locally
-
-Prerequisites: [Rust](https://rustup.rs) (stable, MSVC toolchain on Windows), [Node.js](https://nodejs.org) 20+, and platform build tools ([Tauri prerequisites](https://tauri.app/start/prerequisites/)).
+To build it yourself you need [Rust](https://rustup.rs), [Node.js](https://nodejs.org) 20+ and the [Tauri prerequisites](https://tauri.app/start/prerequisites/):
 
 ```bash
 npm install
 npm run tauri build
 ```
 
-Output installers land in `src-tauri/target/release/bundle/`.
-
-## Supported platforms
-
-| Platform | Format | Status |
-|---|---|---|
-| Windows 10/11 | `.exe` (NSIS), `.msi` | ✅ |
-| Linux | `.deb`, `.rpm`, `.AppImage` | ✅ (built via CI) |
-| macOS | — | Not planned |
-
-## Frequently asked questions
-
-<details><summary><b>How do I earn money as an influencer?</b></summary><br>
-Join Winfluencers for free and get your own coupon code. Every time someone buys with your code you earn commission — there is no minimum follower count to qualify.
-</details>
-
-<details><summary><b>How does the coupon code earning system work?</b></summary><br>
-Customers who use your code get a discount, and you get a share of that sale. Your earnings appear in your dashboard instantly and you can trace each one back to the order it came from.
-</details>
-
-<details><summary><b>Is the commission one-off or recurring?</b></summary><br>
-Recurring. As long as the customer you brought keeps their subscription, you keep earning on every renewal — your income is not limited to the first sale.
-</details>
-
-<details><summary><b>Does it cost anything to join?</b></summary><br>
-No. Winfluencers membership is completely free: no application fee, no monthly charge and no minimum sales requirement. A free Winvestour account is all you need.
-</details>
-
-<details><summary><b>When do I get paid?</b></summary><br>
-Your earnings accumulate and once they pass the payout threshold you can request a payment. Payment history, pending balance and the status of every sale are listed transparently in your dashboard.
-</details>
-
-<details><summary><b>Which products can I promote?</b></summary><br>
-All Winvestour products: Wommerce e-commerce plans, Wocial social media automation, hosting and domain services. Your single code works across all of them.
-</details>
-
-More answers on the [Winfluencers website](https://www.winvestour.com/winfluencers) and the [Winvestour organization page](https://github.com/Winvestour).
+Installers land in `src-tauri/target/release/bundle/`. macOS builds are not planned.
 
 ## More from Winvestour
 
 One Winvestour account works across all four apps.
 
 <table><tr>
-<td align="center" width="33%"><a href="https://github.com/Winvestour/wommerce"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-wommerce.png" width="48" alt=""><br><b>Wommerce</b></a><br><sub><a href="https://www.winvestour.com/wommerce">Website</a></sub></td>
-<td align="center" width="33%"><a href="https://github.com/Winvestour/wocial"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-wocial.png" width="48" alt=""><br><b>Wocial</b></a><br><sub><a href="https://www.winvestour.com/wocial">Website</a></sub></td>
-<td align="center" width="33%"><a href="https://github.com/Winvestour/wellers"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-wellers.png" width="48" alt=""><br><b>Wellers</b></a><br><sub><a href="https://www.winvestour.com/wellers">Website</a></sub></td>
+<td align="center" width="33%"><a href="https://github.com/Winvestour/wommerce"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-wommerce.png" width="48" alt=""><br><b>Wommerce</b></a><br><sub>Your online store, with its own app.</sub></td>
+<td align="center" width="33%"><a href="https://github.com/Winvestour/wocial"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-wocial.png" width="48" alt=""><br><b>Wocial</b></a><br><sub>Social media, planned and posted.</sub></td>
+<td align="center" width="33%"><a href="https://github.com/Winvestour/wellers"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-wellers.png" width="48" alt=""><br><b>Wellers</b></a><br><sub>Resell and earn on every renewal.</sub></td>
 </tr></table>
 
-<div align="center">
+<p align="center"><sub>Made by <a href="https://www.winvestour.com">Winvestour LLC</a>. Keep buzzing.</sub><br><sub><a href="https://www.winvestour.com">Website</a> · <a href="https://www.winvestour.com/contact">Contact</a> · <a href="https://www.winvestour.com/privacy">Privacy</a> · <a href="https://www.winvestour.com/terms">Terms</a> · <a href="https://x.com/winvestour">X</a> · <a href="https://instagram.com/winvestour">Instagram</a> · <a href="https://www.youtube.com/@Winvestour">YouTube</a></sub></p>
 
-### Winfluencers is free. Start today.
+## Licence
 
-Creating an account and using the app is free. You only pay for the paid services you actually use.
-
-<a href="https://www.winvestour.com/register"><img src="https://img.shields.io/badge/Create_a_free_account-E11D48?style=for-the-badge" alt="Create a free account" height="36"></a>&nbsp;
-<a href="https://github.com/Winvestour/winfluencers/releases/latest"><img src="https://img.shields.io/badge/Download-E11D48?style=for-the-badge&logo=github&logoColor=white" alt="Download" height="36"></a>
-
-[Website](https://www.winvestour.com) · [About](https://www.winvestour.com/about) · [Blog](https://www.winvestour.com/blog) · [Contact](https://www.winvestour.com/contact) · [Privacy](https://www.winvestour.com/privacy) · [Terms](https://www.winvestour.com/terms)
-
-[X](https://x.com/winvestour) · [Instagram](https://instagram.com/winvestour) · [YouTube](https://www.youtube.com/@Winvestour) · [info@winvestour.com](mailto:info@winvestour.com)
-
-</div>
-
-## License
-
-MIT — see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE).
